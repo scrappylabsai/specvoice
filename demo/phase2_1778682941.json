@@ -1,0 +1,601 @@
+{
+  "config": {
+    "llm_model": "qwen3.5:0.8b",
+    "embed_model": "all-MiniLM-L6-v2",
+    "partial_to_final_ms": 300,
+    "n_trials_per_case": 3,
+    "n_test_cases": 6
+  },
+  "speculative": {
+    "summary_ms_to_first_token": {
+      "n": 18,
+      "mean": 12.23,
+      "median": 7.65,
+      "min": 5.34,
+      "max": 50.32,
+      "stdev": 11.68
+    },
+    "summary_commit_picker_ms": {
+      "n": 18,
+      "mean": 7.89,
+      "median": 7.58,
+      "min": 5.34,
+      "max": 11.16,
+      "stdev": 1.59
+    },
+    "hit_rate": 1.0,
+    "trials": [
+      {
+        "mode": "speculative",
+        "final": "What's the weather like today?",
+        "partial": "What's the weather",
+        "hypotheses": [
+          "What's the weather",
+          "What's the weather right now",
+          "What's the weather like today?"
+        ],
+        "winner_idx": 2,
+        "winner_text": "What's the weather like today?",
+        "expected_winner_idx": 2,
+        "hit": true,
+        "sims": [
+          0.7458,
+          0.8138,
+          1.0
+        ],
+        "tokens_before_final": 17,
+        "winner_total_tokens": 17,
+        "winner_finished_before_final": true,
+        "advance_text": "It is currently sunny with a 60% chance of rain in the next hour!",
+        "commit_picker_ms": 7.53,
+        "ms_final_to_first_token": 7.53
+      },
+      {
+        "mode": "speculative",
+        "final": "What's the weather like today?",
+        "partial": "What's the weather",
+        "hypotheses": [
+          "What's the weather",
+          "What's the weather right now",
+          "What's the weather like today?"
+        ],
+        "winner_idx": 2,
+        "winner_text": "What's the weather like today?",
+        "expected_winner_idx": 2,
+        "hit": true,
+        "sims": [
+          0.7458,
+          0.8138,
+          1.0
+        ],
+        "tokens_before_final": 31,
+        "winner_total_tokens": 31,
+        "winner_finished_before_final": true,
+        "advance_text": "I'm sorry, I cannot provide real-time weather forecasts, but I can tell you what the current date is and offer to help y",
+        "commit_picker_ms": 5.63,
+        "ms_final_to_first_token": 5.63
+      },
+      {
+        "mode": "speculative",
+        "final": "What's the weather like today?",
+        "partial": "What's the weather",
+        "hypotheses": [
+          "What's the weather",
+          "What's the weather right now",
+          "What's the weather like today?"
+        ],
+        "winner_idx": 2,
+        "winner_text": "What's the weather like today?",
+        "expected_winner_idx": 2,
+        "hit": true,
+        "sims": [
+          0.7458,
+          0.8138,
+          1.0
+        ],
+        "tokens_before_final": 28,
+        "winner_total_tokens": 28,
+        "winner_finished_before_final": true,
+        "advance_text": "I am an AI assistant and do not have access to real-time weather data, so I cannot tell you what the weather is like tod",
+        "commit_picker_ms": 7.25,
+        "ms_final_to_first_token": 7.25
+      },
+      {
+        "mode": "speculative",
+        "final": "Tell me a quick joke about computers.",
+        "partial": "Tell me a quick joke",
+        "hypotheses": [
+          "Tell me a quick joke",
+          "Tell me a quick joke right now",
+          "Tell me a quick joke about computers."
+        ],
+        "winner_idx": 2,
+        "winner_text": "Tell me a quick joke about computers.",
+        "expected_winner_idx": 2,
+        "hit": true,
+        "sims": [
+          0.6769,
+          0.6319,
+          1.0
+        ],
+        "tokens_before_final": 11,
+        "winner_total_tokens": 11,
+        "winner_finished_before_final": true,
+        "advance_text": "The computer is the only one who is never tired!",
+        "commit_picker_ms": 10.58,
+        "ms_final_to_first_token": 10.58
+      },
+      {
+        "mode": "speculative",
+        "final": "Tell me a quick joke about computers.",
+        "partial": "Tell me a quick joke",
+        "hypotheses": [
+          "Tell me a quick joke",
+          "Tell me a quick joke right now",
+          "Tell me a quick joke about computers."
+        ],
+        "winner_idx": 2,
+        "winner_text": "Tell me a quick joke about computers.",
+        "expected_winner_idx": 2,
+        "hit": true,
+        "sims": [
+          0.6769,
+          0.6319,
+          1.0
+        ],
+        "tokens_before_final": 12,
+        "winner_total_tokens": 12,
+        "winner_finished_before_final": true,
+        "advance_text": "My computer isn't joking, but I'm just a program",
+        "commit_picker_ms": 7.85,
+        "ms_final_to_first_token": 7.85
+      },
+      {
+        "mode": "speculative",
+        "final": "Tell me a quick joke about computers.",
+        "partial": "Tell me a quick joke",
+        "hypotheses": [
+          "Tell me a quick joke",
+          "Tell me a quick joke right now",
+          "Tell me a quick joke about computers."
+        ],
+        "winner_idx": 2,
+        "winner_text": "Tell me a quick joke about computers.",
+        "expected_winner_idx": 2,
+        "hit": true,
+        "sims": [
+          0.6769,
+          0.6319,
+          1.0
+        ],
+        "tokens_before_final": 6,
+        "winner_total_tokens": 6,
+        "winner_finished_before_final": true,
+        "advance_text": "Computer jokes often involve \"computer",
+        "commit_picker_ms": 7.07,
+        "ms_final_to_first_token": 7.07
+      },
+      {
+        "mode": "speculative",
+        "final": "What time is it in Tokyo right now?",
+        "partial": "What time is it",
+        "hypotheses": [
+          "What time is it",
+          "What time is it right now",
+          "What time is it in Tokyo right now?"
+        ],
+        "winner_idx": 2,
+        "winner_text": "What time is it in Tokyo right now?",
+        "expected_winner_idx": 2,
+        "hit": true,
+        "sims": [
+          0.6486,
+          0.6526,
+          1.0
+        ],
+        "tokens_before_final": 21,
+        "winner_total_tokens": 21,
+        "winner_finished_before_final": true,
+        "advance_text": "I don't have access to real-time data, so I cannot tell you the current time in Tokyo.",
+        "commit_picker_ms": 7.68,
+        "ms_final_to_first_token": 7.68
+      },
+      {
+        "mode": "speculative",
+        "final": "What time is it in Tokyo right now?",
+        "partial": "What time is it",
+        "hypotheses": [
+          "What time is it",
+          "What time is it right now",
+          "What time is it in Tokyo right now?"
+        ],
+        "winner_idx": 2,
+        "winner_text": "What time is it in Tokyo right now?",
+        "expected_winner_idx": 2,
+        "hit": true,
+        "sims": [
+          0.6486,
+          0.6526,
+          1.0
+        ],
+        "tokens_before_final": 11,
+        "winner_total_tokens": 11,
+        "winner_finished_before_final": true,
+        "advance_text": "It is currently 3:15 PM in Tokyo.",
+        "commit_picker_ms": 5.34,
+        "ms_final_to_first_token": 5.34
+      },
+      {
+        "mode": "speculative",
+        "final": "What time is it in Tokyo right now?",
+        "partial": "What time is it",
+        "hypotheses": [
+          "What time is it",
+          "What time is it right now",
+          "What time is it in Tokyo right now?"
+        ],
+        "winner_idx": 2,
+        "winner_text": "What time is it in Tokyo right now?",
+        "expected_winner_idx": 2,
+        "hit": true,
+        "sims": [
+          0.6486,
+          0.6526,
+          1.0
+        ],
+        "tokens_before_final": 9,
+        "winner_total_tokens": 9,
+        "winner_finished_before_final": true,
+        "advance_text": "I am currently unable to provide the current time",
+        "commit_picker_ms": 8.05,
+        "ms_final_to_first_token": 8.05
+      },
+      {
+        "mode": "speculative",
+        "final": "Can you remind me to call mom tomorrow?",
+        "partial": "Can you remind me to",
+        "hypotheses": [
+          "Can you remind me to",
+          "Can you remind me to right now",
+          "Can you remind me to call mom tomorrow?"
+        ],
+        "winner_idx": 2,
+        "winner_text": "Can you remind me to call mom tomorrow?",
+        "expected_winner_idx": 2,
+        "hit": true,
+        "sims": [
+          0.463,
+          0.4771,
+          1.0
+        ],
+        "tokens_before_final": 9,
+        "winner_total_tokens": 9,
+        "winner_finished_before_final": true,
+        "advance_text": "I can help you set up a reminder for",
+        "commit_picker_ms": 6.45,
+        "ms_final_to_first_token": 6.45
+      },
+      {
+        "mode": "speculative",
+        "final": "Can you remind me to call mom tomorrow?",
+        "partial": "Can you remind me to",
+        "hypotheses": [
+          "Can you remind me to",
+          "Can you remind me to right now",
+          "Can you remind me to call mom tomorrow?"
+        ],
+        "winner_idx": 2,
+        "winner_text": "Can you remind me to call mom tomorrow?",
+        "expected_winner_idx": 2,
+        "hit": true,
+        "sims": [
+          0.463,
+          0.4771,
+          1.0
+        ],
+        "tokens_before_final": 0,
+        "winner_total_tokens": 1,
+        "winner_finished_before_final": false,
+        "advance_text": "",
+        "commit_picker_ms": 8.09,
+        "ms_final_to_first_token": 50.32
+      },
+      {
+        "mode": "speculative",
+        "final": "Can you remind me to call mom tomorrow?",
+        "partial": "Can you remind me to",
+        "hypotheses": [
+          "Can you remind me to",
+          "Can you remind me to right now",
+          "Can you remind me to call mom tomorrow?"
+        ],
+        "winner_idx": 2,
+        "winner_text": "Can you remind me to call mom tomorrow?",
+        "expected_winner_idx": 2,
+        "hit": true,
+        "sims": [
+          0.463,
+          0.4771,
+          1.0
+        ],
+        "tokens_before_final": 9,
+        "winner_total_tokens": 9,
+        "winner_finished_before_final": true,
+        "advance_text": "Sure! I'll call your mom tomorrow.",
+        "commit_picker_ms": 7.63,
+        "ms_final_to_first_token": 7.63
+      },
+      {
+        "mode": "speculative",
+        "final": "How do I make a pot of coffee?",
+        "partial": "How do I make",
+        "hypotheses": [
+          "How do I make",
+          "How do I make right now",
+          "How do I make a pot of coffee?"
+        ],
+        "winner_idx": 2,
+        "winner_text": "How do I make a pot of coffee?",
+        "expected_winner_idx": 2,
+        "hit": true,
+        "sims": [
+          0.5323,
+          0.4469,
+          1.0
+        ],
+        "tokens_before_final": 10,
+        "winner_total_tokens": 10,
+        "winner_finished_before_final": true,
+        "advance_text": "To make a pot of coffee, you should brew",
+        "commit_picker_ms": 11.16,
+        "ms_final_to_first_token": 11.16
+      },
+      {
+        "mode": "speculative",
+        "final": "How do I make a pot of coffee?",
+        "partial": "How do I make",
+        "hypotheses": [
+          "How do I make",
+          "How do I make right now",
+          "How do I make a pot of coffee?"
+        ],
+        "winner_idx": 2,
+        "winner_text": "How do I make a pot of coffee?",
+        "expected_winner_idx": 2,
+        "hit": true,
+        "sims": [
+          0.5323,
+          0.4469,
+          1.0
+        ],
+        "tokens_before_final": 0,
+        "winner_total_tokens": 10,
+        "winner_finished_before_final": false,
+        "advance_text": "",
+        "commit_picker_ms": 10.67,
+        "ms_final_to_first_token": 20.19
+      },
+      {
+        "mode": "speculative",
+        "final": "How do I make a pot of coffee?",
+        "partial": "How do I make",
+        "hypotheses": [
+          "How do I make",
+          "How do I make right now",
+          "How do I make a pot of coffee?"
+        ],
+        "winner_idx": 2,
+        "winner_text": "How do I make a pot of coffee?",
+        "expected_winner_idx": 2,
+        "hit": true,
+        "sims": [
+          0.5323,
+          0.4469,
+          1.0
+        ],
+        "tokens_before_final": 0,
+        "winner_total_tokens": 1,
+        "winner_finished_before_final": false,
+        "advance_text": "",
+        "commit_picker_ms": 7.36,
+        "ms_final_to_first_token": 33.78
+      },
+      {
+        "mode": "speculative",
+        "final": "Set a timer for fifteen minutes please.",
+        "partial": "Set a timer",
+        "hypotheses": [
+          "Set a timer",
+          "Set a timer right now",
+          "Set a timer for fifteen minutes please."
+        ],
+        "winner_idx": 2,
+        "winner_text": "Set a timer for fifteen minutes please.",
+        "expected_winner_idx": 2,
+        "hit": true,
+        "sims": [
+          0.7117,
+          0.7786,
+          1.0
+        ],
+        "tokens_before_final": 9,
+        "winner_total_tokens": 9,
+        "winner_finished_before_final": true,
+        "advance_text": "I am unable to set timers for you.",
+        "commit_picker_ms": 7.22,
+        "ms_final_to_first_token": 7.22
+      },
+      {
+        "mode": "speculative",
+        "final": "Set a timer for fifteen minutes please.",
+        "partial": "Set a timer",
+        "hypotheses": [
+          "Set a timer",
+          "Set a timer right now",
+          "Set a timer for fifteen minutes please."
+        ],
+        "winner_idx": 2,
+        "winner_text": "Set a timer for fifteen minutes please.",
+        "expected_winner_idx": 2,
+        "hit": true,
+        "sims": [
+          0.7117,
+          0.7786,
+          1.0
+        ],
+        "tokens_before_final": 6,
+        "winner_total_tokens": 6,
+        "winner_finished_before_final": true,
+        "advance_text": "I cannot set a timer.",
+        "commit_picker_ms": 7.39,
+        "ms_final_to_first_token": 7.39
+      },
+      {
+        "mode": "speculative",
+        "final": "Set a timer for fifteen minutes please.",
+        "partial": "Set a timer",
+        "hypotheses": [
+          "Set a timer",
+          "Set a timer right now",
+          "Set a timer for fifteen minutes please."
+        ],
+        "winner_idx": 2,
+        "winner_text": "Set a timer for fifteen minutes please.",
+        "expected_winner_idx": 2,
+        "hit": true,
+        "sims": [
+          0.7117,
+          0.7786,
+          1.0
+        ],
+        "tokens_before_final": 10,
+        "winner_total_tokens": 10,
+        "winner_finished_before_final": true,
+        "advance_text": "I am unable to set timers on my devices.",
+        "commit_picker_ms": 9.04,
+        "ms_final_to_first_token": 9.04
+      }
+    ]
+  },
+  "baseline": {
+    "summary_ms_to_first_token": {
+      "n": 18,
+      "mean": 188.28,
+      "median": 153.45,
+      "min": 137.31,
+      "max": 284.07,
+      "stdev": 53.06
+    },
+    "trials": [
+      {
+        "mode": "baseline",
+        "final": "What's the weather like today?",
+        "ms_final_to_first_token": 145.36,
+        "response_preview": "It's currently cloudy with a mild temperature of 72\u00b0F."
+      },
+      {
+        "mode": "baseline",
+        "final": "What's the weather like today?",
+        "ms_final_to_first_token": 261.51,
+        "response_preview": "The weather is currently sunny and mild in the park."
+      },
+      {
+        "mode": "baseline",
+        "final": "What's the weather like today?",
+        "ms_final_to_first_token": 141.21,
+        "response_preview": "I am an AI and do not have access to real-time weather data, so I cannot tell yo"
+      },
+      {
+        "mode": "baseline",
+        "final": "Tell me a quick joke about computers.",
+        "ms_final_to_first_token": 191.96,
+        "response_preview": "I can't tell jokes about computers, but I can tell you that my \"thoughts\" are ju"
+      },
+      {
+        "mode": "baseline",
+        "final": "Tell me a quick joke about computers.",
+        "ms_final_to_first_token": 137.31,
+        "response_preview": "I can't tell jokes about computers, but you might want to try a joke about the i"
+      },
+      {
+        "mode": "baseline",
+        "final": "Tell me a quick joke about computers.",
+        "ms_final_to_first_token": 156.24,
+        "response_preview": "I can't tell jokes about computers, but I'd love to hear one about robots!"
+      },
+      {
+        "mode": "baseline",
+        "final": "What time is it in Tokyo right now?",
+        "ms_final_to_first_token": 147.79,
+        "response_preview": "It is currently 11:30 PM in Tokyo."
+      },
+      {
+        "mode": "baseline",
+        "final": "What time is it in Tokyo right now?",
+        "ms_final_to_first_token": 207.21,
+        "response_preview": "The time in Tokyo is currently 09:15 PM."
+      },
+      {
+        "mode": "baseline",
+        "final": "What time is it in Tokyo right now?",
+        "ms_final_to_first_token": 147.2,
+        "response_preview": "It is 10:00 AM in Tokyo."
+      },
+      {
+        "mode": "baseline",
+        "final": "Can you remind me to call mom tomorrow?",
+        "ms_final_to_first_token": 284.07,
+        "response_preview": "I can't remind you to call your mother, but you can check her phone on the way h"
+      },
+      {
+        "mode": "baseline",
+        "final": "Can you remind me to call mom tomorrow?",
+        "ms_final_to_first_token": 250.96,
+        "response_preview": "Yes, I'll remind you to call your mom tomorrow!"
+      },
+      {
+        "mode": "baseline",
+        "final": "Can you remind me to call mom tomorrow?",
+        "ms_final_to_first_token": 225.19,
+        "response_preview": "Sure, I'll call you tomorrow!"
+      },
+      {
+        "mode": "baseline",
+        "final": "How do I make a pot of coffee?",
+        "ms_final_to_first_token": 248.79,
+        "response_preview": "To brew a pot of coffee, you should pour boiling water into a mug, add coffee gr"
+      },
+      {
+        "mode": "baseline",
+        "final": "How do I make a pot of coffee?",
+        "ms_final_to_first_token": 150.67,
+        "response_preview": "To make a pot of coffee, you should start by boiling water, then add coffee grou"
+      },
+      {
+        "mode": "baseline",
+        "final": "How do I make a pot of coffee?",
+        "ms_final_to_first_token": 262.93,
+        "response_preview": "To make a pot of coffee, you need to brew a pot of water and then add a splash o"
+      },
+      {
+        "mode": "baseline",
+        "final": "Set a timer for fifteen minutes please.",
+        "ms_final_to_first_token": 145.96,
+        "response_preview": "I am sorry, but I cannot set a timer for you; I can only speak."
+      },
+      {
+        "mode": "baseline",
+        "final": "Set a timer for fifteen minutes please.",
+        "ms_final_to_first_token": 140.9,
+        "response_preview": "I'm ready to set the timer for fifteen minutes; please give me the time you'd li"
+      },
+      {
+        "mode": "baseline",
+        "final": "Set a timer for fifteen minutes please.",
+        "ms_final_to_first_token": 143.84,
+        "response_preview": "I cannot set a timer for you directly as I am an AI model, but I can remind you "
+      }
+    ]
+  },
+  "speedup_x": 15.39
+}

@@ -1,0 +1,274 @@
+{
+  "config": {
+    "llm_model": "qwen3.5:0.8b",
+    "embed_model": "all-MiniLM-L6-v2",
+    "whisper_model": "small.en",
+    "chunk_ms": 250,
+    "silence_pad_ms": 400,
+    "K": 3
+  },
+  "speculative": {
+    "summary": {
+      "n": 8,
+      "mean": 54.18,
+      "median": 51.65,
+      "min": 49.27,
+      "max": 65.85,
+      "stdev": 6.2
+    },
+    "trials": [
+      {
+        "t_speculation_start_ms": 955.58,
+        "partial_at_spec": "What's the weather?",
+        "t_final_asr_ms": 2852.52,
+        "final_transcript": "What's the weather like today?",
+        "winner_idx": 2,
+        "winner_hypothesis": "What's the weather? like today",
+        "sims": [
+          0.828,
+          0.834,
+          0.95
+        ],
+        "commit_picker_ms": 65.85,
+        "mouth_to_mouth_ms": 65.85,
+        "winner_audio_ready_before_commit": true,
+        "winner_first_sentence": "Here is the current weather forecast for today.",
+        "audio_duration_ms": 1509.2,
+        "tokens_at_final": 9,
+        "input_text": "What's the weather like today?"
+      },
+      {
+        "t_speculation_start_ms": 572.92,
+        "partial_at_spec": "What's the weather?",
+        "t_final_asr_ms": 2446.21,
+        "final_transcript": "What's the weather like today?",
+        "winner_idx": 2,
+        "winner_hypothesis": "What's the weather? like today",
+        "sims": [
+          0.828,
+          0.834,
+          0.95
+        ],
+        "commit_picker_ms": 51.37,
+        "mouth_to_mouth_ms": 51.37,
+        "winner_audio_ready_before_commit": true,
+        "winner_first_sentence": "The weather is currently sunny and warm.",
+        "audio_duration_ms": 1509.2,
+        "tokens_at_final": 8,
+        "input_text": "What's the weather like today?"
+      },
+      {
+        "t_speculation_start_ms": 795.3,
+        "partial_at_spec": "Tell me you-",
+        "t_final_asr_ms": 3635.01,
+        "final_transcript": "Tell me a quick joke about computers.",
+        "winner_idx": 0,
+        "winner_hypothesis": "Tell me you-",
+        "sims": [
+          0.255,
+          0.254,
+          0.231
+        ],
+        "commit_picker_ms": 49.27,
+        "mouth_to_mouth_ms": 49.27,
+        "winner_audio_ready_before_commit": true,
+        "winner_first_sentence": "I am an AI assistant, so I can't say \"you\" directly, but I can help you with whatever question you have!",
+        "audio_duration_ms": 2287.1,
+        "tokens_at_final": 27,
+        "input_text": "Tell me a quick joke about computers."
+      },
+      {
+        "t_speculation_start_ms": 885.01,
+        "partial_at_spec": "Tell me you-",
+        "t_final_asr_ms": 3663.59,
+        "final_transcript": "Tell me a quick joke about computers.",
+        "winner_idx": 0,
+        "winner_hypothesis": "Tell me you-",
+        "sims": [
+          0.255,
+          0.254,
+          0.231
+        ],
+        "commit_picker_ms": 53.86,
+        "mouth_to_mouth_ms": 53.86,
+        "winner_audio_ready_before_commit": true,
+        "winner_first_sentence": "I am an AI assistant designed to help you with your tasks, so please ask me what you need help with!",
+        "audio_duration_ms": 2287.1,
+        "tokens_at_final": 23,
+        "input_text": "Tell me a quick joke about computers."
+      },
+      {
+        "t_speculation_start_ms": 864.97,
+        "partial_at_spec": "What time is it?",
+        "t_final_asr_ms": 2827.4,
+        "final_transcript": "What time is it in Tokyo right now?",
+        "winner_idx": 1,
+        "winner_hypothesis": "What time is it? right now",
+        "sims": [
+          0.652,
+          0.68,
+          0.642
+        ],
+        "commit_picker_ms": 61.67,
+        "mouth_to_mouth_ms": 61.67,
+        "winner_audio_ready_before_commit": true,
+        "winner_first_sentence": "It is currently 3:00 PM.",
+        "audio_duration_ms": 1996.9,
+        "tokens_at_final": 9,
+        "input_text": "What time is it in Tokyo right now?"
+      },
+      {
+        "t_speculation_start_ms": 869.91,
+        "partial_at_spec": "What time is it?",
+        "t_final_asr_ms": 2815.64,
+        "final_transcript": "What time is it in Tokyo right now?",
+        "winner_idx": 1,
+        "winner_hypothesis": "What time is it? right now",
+        "sims": [
+          0.652,
+          0.68,
+          0.642
+        ],
+        "commit_picker_ms": 49.32,
+        "mouth_to_mouth_ms": 49.32,
+        "winner_audio_ready_before_commit": true,
+        "winner_first_sentence": "It is currently 2:00 PM.",
+        "audio_duration_ms": 1996.9,
+        "tokens_at_final": 9,
+        "input_text": "What time is it in Tokyo right now?"
+      },
+      {
+        "t_speculation_start_ms": 577.89,
+        "partial_at_spec": "Set a time.",
+        "t_final_asr_ms": 3390.84,
+        "final_transcript": "Set a timer for 15 minutes please.",
+        "winner_idx": 0,
+        "winner_hypothesis": "Set a time.",
+        "sims": [
+          0.578,
+          0.518,
+          0.484
+        ],
+        "commit_picker_ms": 51.93,
+        "mouth_to_mouth_ms": 51.93,
+        "winner_audio_ready_before_commit": true,
+        "winner_first_sentence": "I'm ready to set a time; please specify the time you'd like me to set.",
+        "audio_duration_ms": 2380.0,
+        "tokens_at_final": 19,
+        "input_text": "Set a timer for fifteen minutes please."
+      },
+      {
+        "t_speculation_start_ms": 569.33,
+        "partial_at_spec": "Set a time.",
+        "t_final_asr_ms": 3369.16,
+        "final_transcript": "Set a timer for 15 minutes please.",
+        "winner_idx": 0,
+        "winner_hypothesis": "Set a time.",
+        "sims": [
+          0.578,
+          0.518,
+          0.484
+        ],
+        "commit_picker_ms": 50.16,
+        "mouth_to_mouth_ms": 50.16,
+        "winner_audio_ready_before_commit": true,
+        "winner_first_sentence": "Please specify a desired time or time zone to set it.",
+        "audio_duration_ms": 2380.0,
+        "tokens_at_final": 12,
+        "input_text": "Set a timer for fifteen minutes please."
+      }
+    ]
+  },
+  "baseline": {
+    "summary": {
+      "n": 8,
+      "mean": 337.21,
+      "median": 293.66,
+      "min": 239.11,
+      "max": 558.65,
+      "stdev": 102.29
+    },
+    "trials": [
+      {
+        "t_final_asr_ms": 2155.5,
+        "final_transcript": "What's the weather like today?",
+        "asr_after_final_ms": 49.48,
+        "ms_final_to_first_sentence_llm": 228.32,
+        "mouth_to_mouth_ms": 297.0,
+        "first_sentence": "The weather is currently clear and sunny with a moderate temperature of 15\u00b0C.",
+        "audio_duration_ms": 1509.2,
+        "input_text": "What's the weather like today?"
+      },
+      {
+        "t_final_asr_ms": 2154.19,
+        "final_transcript": "What's the weather like today?",
+        "asr_after_final_ms": 42.17,
+        "ms_final_to_first_sentence_llm": 266.66,
+        "mouth_to_mouth_ms": 383.52,
+        "first_sentence": "I am an AI, so I cannot access the weather for today, but I can tell you that the forecast for today is sunny with a temperature of around 70\u00b0F.",
+        "audio_duration_ms": 1509.2,
+        "input_text": "What's the weather like today?"
+      },
+      {
+        "t_final_asr_ms": 2907.0,
+        "final_transcript": "Tell me a quick joke about computers.",
+        "asr_after_final_ms": 178.08,
+        "ms_final_to_first_sentence_llm": 424.82,
+        "mouth_to_mouth_ms": 558.65,
+        "first_sentence": "Computer jokes are often about the frustration of being overwhelmed by a bunch of data or the sheer absurdity of how a computer can do everything you want to do without a human.",
+        "audio_duration_ms": 2287.1,
+        "input_text": "Tell me a quick joke about computers."
+      },
+      {
+        "t_final_asr_ms": 2907.64,
+        "final_transcript": "Tell me a quick joke about computers.",
+        "asr_after_final_ms": 44.55,
+        "ms_final_to_first_sentence_llm": 198.75,
+        "mouth_to_mouth_ms": 239.11,
+        "first_sentence": "Why don't computers ever get lost?",
+        "audio_duration_ms": 2287.1,
+        "input_text": "Tell me a quick joke about computers."
+      },
+      {
+        "t_final_asr_ms": 2406.26,
+        "final_transcript": "What time is it in Tokyo right now?",
+        "asr_after_final_ms": 50.75,
+        "ms_final_to_first_sentence_llm": 242.16,
+        "mouth_to_mouth_ms": 290.33,
+        "first_sentence": "The time in Tokyo is currently 12:30 PM.",
+        "audio_duration_ms": 1996.9,
+        "input_text": "What time is it in Tokyo right now?"
+      },
+      {
+        "t_final_asr_ms": 2405.12,
+        "final_transcript": "What time is it in Tokyo right now?",
+        "asr_after_final_ms": 49.99,
+        "ms_final_to_first_sentence_llm": 223.41,
+        "mouth_to_mouth_ms": 268.31,
+        "first_sentence": "Tokyo is currently at 11:30 AM.",
+        "audio_duration_ms": 1996.9,
+        "input_text": "What time is it in Tokyo right now?"
+      },
+      {
+        "t_final_asr_ms": 2906.53,
+        "final_transcript": "Set a timer for 15 minutes please.",
+        "asr_after_final_ms": 157.91,
+        "ms_final_to_first_sentence_llm": 317.98,
+        "mouth_to_mouth_ms": 373.9,
+        "first_sentence": "I can't set a timer for you.",
+        "audio_duration_ms": 2380.0,
+        "input_text": "Set a timer for fifteen minutes please."
+      },
+      {
+        "t_final_asr_ms": 2907.17,
+        "final_transcript": "Set a timer for 15 minutes please.",
+        "asr_after_final_ms": 48.64,
+        "ms_final_to_first_sentence_llm": 234.85,
+        "mouth_to_mouth_ms": 286.89,
+        "first_sentence": "I am ready to help set up a 15-minute timer for you.",
+        "audio_duration_ms": 2380.0,
+        "input_text": "Set a timer for fifteen minutes please."
+      }
+    ]
+  }
+}

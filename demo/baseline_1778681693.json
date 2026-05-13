@@ -1,0 +1,92 @@
+[
+  {
+    "input_wav": "samples/sample_00.wav",
+    "audio_duration_ms": 1904.0,
+    "vad_segments": 1,
+    "transcript": "Hey, what's the weather like today?",
+    "response": "It's a beautiful sunny day with a perfect temperature of 72\u00b0F! \u2600\ufe0f\ud83c\udf24\ufe0f",
+    "output_wav": "results/sample_00_reply.wav",
+    "timing": {
+      "abs_ms": {
+        "start": 0.0,
+        "audio_loaded": 0.1,
+        "vad_done": 66.3,
+        "asr_done": 105.0,
+        "llm_first_token": 369.4,
+        "llm_done": 375.0,
+        "tts_done": 459.0
+      },
+      "delta_ms": {
+        "start": 0.0,
+        "audio_loaded": 0.1,
+        "vad_done": 66.2,
+        "asr_done": 38.7,
+        "llm_first_token": 264.3,
+        "llm_done": 5.7,
+        "tts_done": 84.0
+      },
+      "total_ms": 459.0
+    },
+    "expected": "Hey, what's the weather like today?"
+  },
+  {
+    "input_wav": "samples/sample_01.wav",
+    "audio_duration_ms": 2217.5,
+    "vad_segments": 1,
+    "transcript": "Tell me the quick joke about computers.",
+    "response": "Oh, the \"computer\" joke is that they can't tell you why they're broken, but you can tell them they're the only ones who can tell you why they're broken!",
+    "output_wav": "results/sample_01_reply.wav",
+    "timing": {
+      "abs_ms": {
+        "start": 0.0,
+        "audio_loaded": 0.1,
+        "vad_done": 7.8,
+        "asr_done": 99.3,
+        "llm_first_token": 245.7,
+        "llm_done": 342.2,
+        "tts_done": 443.2
+      },
+      "delta_ms": {
+        "start": 0.0,
+        "audio_loaded": 0.1,
+        "vad_done": 7.7,
+        "asr_done": 91.5,
+        "llm_first_token": 146.4,
+        "llm_done": 96.5,
+        "tts_done": 101.0
+      },
+      "total_ms": 443.2
+    },
+    "expected": "Tell me a quick joke about computers."
+  },
+  {
+    "input_wav": "samples/sample_02.wav",
+    "audio_duration_ms": 2171.1,
+    "vad_segments": 1,
+    "transcript": "What time is it in Tokyo right now?",
+    "response": "It's currently 2:33 PM in Tokyo, so I guess you can probably grab a bite to eat!",
+    "output_wav": "results/sample_02_reply.wav",
+    "timing": {
+      "abs_ms": {
+        "start": 0.0,
+        "audio_loaded": 0.1,
+        "vad_done": 6.2,
+        "asr_done": 94.7,
+        "llm_first_token": 282.0,
+        "llm_done": 321.9,
+        "tts_done": 388.4
+      },
+      "delta_ms": {
+        "start": 0.0,
+        "audio_loaded": 0.1,
+        "vad_done": 6.1,
+        "asr_done": 88.5,
+        "llm_first_token": 187.3,
+        "llm_done": 39.9,
+        "tts_done": 66.5
+      },
+      "total_ms": 388.4
+    },
+    "expected": "What time is it in Tokyo right now?"
+  }
+]

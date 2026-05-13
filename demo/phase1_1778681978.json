@@ -1,0 +1,284 @@
+{
+  "n_trials": 10,
+  "seed": 42,
+  "speculative": {
+    "summary": {
+      "n": 10,
+      "swap_ms": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "p95": 0.0,
+        "stdev": 0.0
+      },
+      "primary_render_ms": {
+        "mean": 139.49,
+        "median": 136.02
+      }
+    },
+    "trials": [
+      {
+        "mode": "speculative",
+        "interrupt_s": 1.1640156496877827,
+        "primary_render_ms": 154.47,
+        "pivot_render_ms": 154.47,
+        "play_primary_start_ms": 154.47,
+        "interrupt_at_ms": 1321.03,
+        "swap_latency_ms": 0.0,
+        "primary_pcm_len": 174080,
+        "pivot_pcm_len": 51712,
+        "sample_rate": 22050
+      },
+      {
+        "mode": "speculative",
+        "interrupt_s": 0.3813993070826871,
+        "primary_render_ms": 122.29,
+        "pivot_render_ms": 122.29,
+        "play_primary_start_ms": 122.29,
+        "interrupt_at_ms": 504.79,
+        "swap_latency_ms": 0.0,
+        "primary_pcm_len": 171776,
+        "pivot_pcm_len": 48128,
+        "sample_rate": 22050
+      },
+      {
+        "mode": "speculative",
+        "interrupt_s": 0.9676402661837515,
+        "primary_render_ms": 115.29,
+        "pivot_render_ms": 115.29,
+        "play_primary_start_ms": 115.29,
+        "interrupt_at_ms": 1084.3,
+        "swap_latency_ms": 0.0,
+        "primary_pcm_len": 166656,
+        "pivot_pcm_len": 57344,
+        "sample_rate": 22050
+      },
+      {
+        "mode": "speculative",
+        "interrupt_s": 0.32180381182007023,
+        "primary_render_ms": 141.59,
+        "pivot_render_ms": 141.59,
+        "play_primary_start_ms": 141.59,
+        "interrupt_at_ms": 464.04,
+        "swap_latency_ms": 0.0,
+        "primary_pcm_len": 174592,
+        "pivot_pcm_len": 57344,
+        "sample_rate": 22050
+      },
+      {
+        "mode": "speculative",
+        "interrupt_s": 0.929618581820197,
+        "primary_render_ms": 128.0,
+        "pivot_render_ms": 128.0,
+        "play_primary_start_ms": 128.0,
+        "interrupt_at_ms": 1059.24,
+        "swap_latency_ms": 0.0,
+        "primary_pcm_len": 168960,
+        "pivot_pcm_len": 54016,
+        "sample_rate": 22050
+      },
+      {
+        "mode": "speculative",
+        "interrupt_s": 0.7839717601690097,
+        "primary_render_ms": 149.61,
+        "pivot_render_ms": 149.61,
+        "play_primary_start_ms": 149.61,
+        "interrupt_at_ms": 934.68,
+        "swap_latency_ms": 0.0,
+        "primary_pcm_len": 206336,
+        "pivot_pcm_len": 45312,
+        "sample_rate": 22050
+      },
+      {
+        "mode": "speculative",
+        "interrupt_s": 1.1864495772686976,
+        "primary_render_ms": 165.69,
+        "pivot_render_ms": 165.69,
+        "play_primary_start_ms": 165.69,
+        "interrupt_at_ms": 1354.24,
+        "swap_latency_ms": 0.0,
+        "primary_pcm_len": 204032,
+        "pivot_pcm_len": 53504,
+        "sample_rate": 22050
+      },
+      {
+        "mode": "speculative",
+        "interrupt_s": 0.6423256714733895,
+        "primary_render_ms": 122.48,
+        "pivot_render_ms": 122.48,
+        "play_primary_start_ms": 122.48,
+        "interrupt_at_ms": 765.75,
+        "swap_latency_ms": 0.0,
+        "primary_pcm_len": 172288,
+        "pivot_pcm_len": 40192,
+        "sample_rate": 22050
+      },
+      {
+        "mode": "speculative",
+        "interrupt_s": 1.4443769938688156,
+        "primary_render_ms": 130.45,
+        "pivot_render_ms": 130.45,
+        "play_primary_start_ms": 130.45,
+        "interrupt_at_ms": 1577.06,
+        "swap_latency_ms": 0.0,
+        "primary_pcm_len": 171776,
+        "pivot_pcm_len": 45824,
+        "sample_rate": 22050
+      },
+      {
+        "mode": "speculative",
+        "interrupt_s": 0.3205695963941923,
+        "primary_render_ms": 165.02,
+        "pivot_render_ms": 165.02,
+        "play_primary_start_ms": 165.02,
+        "interrupt_at_ms": 486.54,
+        "swap_latency_ms": 0.0,
+        "primary_pcm_len": 209408,
+        "pivot_pcm_len": 54528,
+        "sample_rate": 22050
+      }
+    ]
+  },
+  "baseline": {
+    "summary": {
+      "n": 10,
+      "swap_ms": {
+        "mean": 41.58,
+        "median": 41.88,
+        "min": 35.05,
+        "max": 50.17,
+        "p95": 50.171,
+        "stdev": 4.27
+      },
+      "primary_render_ms": {
+        "mean": 121.8,
+        "median": 118.32
+      }
+    },
+    "trials": [
+      {
+        "mode": "baseline",
+        "interrupt_s": 1.1640156496877827,
+        "primary_render_ms": 111.91,
+        "pivot_render_ms": null,
+        "play_primary_start_ms": 111.91,
+        "interrupt_at_ms": 1278.41,
+        "swap_latency_ms": 42.965,
+        "primary_pcm_len": 164608,
+        "pivot_pcm_len": 54528,
+        "sample_rate": 22050
+      },
+      {
+        "mode": "baseline",
+        "interrupt_s": 0.3813993070826871,
+        "primary_render_ms": 111.77,
+        "pivot_render_ms": null,
+        "play_primary_start_ms": 111.77,
+        "interrupt_at_ms": 493.94,
+        "swap_latency_ms": 36.659,
+        "primary_pcm_len": 172288,
+        "pivot_pcm_len": 46080,
+        "sample_rate": 22050
+      },
+      {
+        "mode": "baseline",
+        "interrupt_s": 0.9676402661837515,
+        "primary_render_ms": 115.1,
+        "pivot_render_ms": null,
+        "play_primary_start_ms": 115.1,
+        "interrupt_at_ms": 1083.85,
+        "swap_latency_ms": 41.337,
+        "primary_pcm_len": 163840,
+        "pivot_pcm_len": 54016,
+        "sample_rate": 22050
+      },
+      {
+        "mode": "baseline",
+        "interrupt_s": 0.32180381182007023,
+        "primary_render_ms": 99.87,
+        "pivot_render_ms": null,
+        "play_primary_start_ms": 99.87,
+        "interrupt_at_ms": 422.37,
+        "swap_latency_ms": 35.051,
+        "primary_pcm_len": 168192,
+        "pivot_pcm_len": 52480,
+        "sample_rate": 22050
+      },
+      {
+        "mode": "baseline",
+        "interrupt_s": 0.929618581820197,
+        "primary_render_ms": 121.08,
+        "pivot_render_ms": null,
+        "play_primary_start_ms": 121.08,
+        "interrupt_at_ms": 1051.96,
+        "swap_latency_ms": 44.487,
+        "primary_pcm_len": 176384,
+        "pivot_pcm_len": 52992,
+        "sample_rate": 22050
+      },
+      {
+        "mode": "baseline",
+        "interrupt_s": 0.7839717601690097,
+        "primary_render_ms": 136.5,
+        "pivot_render_ms": null,
+        "play_primary_start_ms": 136.5,
+        "interrupt_at_ms": 921.45,
+        "swap_latency_ms": 43.525,
+        "primary_pcm_len": 200448,
+        "pivot_pcm_len": 47104,
+        "sample_rate": 22050
+      },
+      {
+        "mode": "baseline",
+        "interrupt_s": 1.1864495772686976,
+        "primary_render_ms": 138.7,
+        "pivot_render_ms": null,
+        "play_primary_start_ms": 138.7,
+        "interrupt_at_ms": 1326.46,
+        "swap_latency_ms": 50.171,
+        "primary_pcm_len": 199680,
+        "pivot_pcm_len": 55296,
+        "sample_rate": 22050
+      },
+      {
+        "mode": "baseline",
+        "interrupt_s": 0.6423256714733895,
+        "primary_render_ms": 115.56,
+        "pivot_render_ms": null,
+        "play_primary_start_ms": 115.56,
+        "interrupt_at_ms": 758.99,
+        "swap_latency_ms": 39.918,
+        "primary_pcm_len": 168448,
+        "pivot_pcm_len": 41728,
+        "sample_rate": 22050
+      },
+      {
+        "mode": "baseline",
+        "interrupt_s": 1.4443769938688156,
+        "primary_render_ms": 137.39,
+        "pivot_render_ms": null,
+        "play_primary_start_ms": 137.39,
+        "interrupt_at_ms": 1583.91,
+        "swap_latency_ms": 42.413,
+        "primary_pcm_len": 177408,
+        "pivot_pcm_len": 49408,
+        "sample_rate": 22050
+      },
+      {
+        "mode": "baseline",
+        "interrupt_s": 0.3205695963941923,
+        "primary_render_ms": 130.15,
+        "pivot_render_ms": null,
+        "play_primary_start_ms": 130.15,
+        "interrupt_at_ms": 451.63,
+        "swap_latency_ms": 39.23,
+        "primary_pcm_len": 201216,
+        "pivot_pcm_len": 58112,
+        "sample_rate": 22050
+      }
+    ]
+  },
+  "speedup_x": 41580.0,
+  "saved_ms_per_interrupt": 41.58
+}
